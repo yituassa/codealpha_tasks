@@ -8,7 +8,7 @@ This repository contains my completed tasks for the CodeAlpha Python Programming
 |---|---|---|
 | Task 1 | Hangman Game | [Task1_hangman](./Task1_hangman) |
 | Task 2 | Stock Portfolio Tracker | [Task2_stockTracker](./Task2_stockTracker) |
-| Task 3 | Basic Chatbot | [Task4_chatbot](./Task3_chatbot) |
+| Task 3 | Basic Chatbot | [Task3_chatbot](./Task3_chatbot) |
 
 ## 🚀 How to Run
 
