@@ -14,7 +14,7 @@ A text-based word guessing game built with Python.
 ## 💬 Example
 
 ```text
-=== Welcome to Hangman! ===
+     Welcome to Hangman!
 The word has 6 letters. You may miss 6 times.
 Word: _ _ _ _ _ _
 Guess a letter: p
